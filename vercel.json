@@ -1,0 +1,21 @@
+{
+  "buildCommand": "echo 'Static site, no build needed'",
+  "outputDirectory": ".",
+  "public": true,
+  "env": {
+    "EMAILJS_SERVICE_ID": "service_5ceueuu",
+    "EMAILJS_TEMPLATE_ID": "template_sr73bmw",
+    "EMAILJS_PUBLIC_KEY": "4LbHCgVgzyzRldvyQ"
+  },
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, s-maxage=3600"
+        }
+      ]
+    }
+  ]
+}
